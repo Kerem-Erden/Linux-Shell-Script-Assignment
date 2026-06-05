@@ -1,0 +1,5 @@
+#!/bin/bash
+
+source ./localVar.sh
+
+echo "Local variable: $name"

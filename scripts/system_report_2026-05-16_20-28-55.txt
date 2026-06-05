@@ -1,0 +1,42 @@
+                     SİSTEM BİLGİLERİ DASHBOARD                      
+         Rapor Tarihi: 2026-05-16 20:28:55                  
+
+[a] KULLANICI VE GİRİŞ BİLGİLERİ
+Aktif Kullanıcı  : serok
+Giriş Zamanı     : 2026-05-16 19:59
+
+[b] SİSTEM ÇALIŞMA SÜRESİ (UPTIME)
+-----------------------------------------
+Uptime Bilgisi   : up 29 minutes
+
+[c] KABUK VE İŞLETİM SİSTEMİ TİPİ
+-----------------------------------------
+Mevcut Shell     : /bin/bash
+OS Tipi          : GNU/Linux
+Dağıtım İsmi     : Ubuntu
+
+[d] DİZİN BİLGİLERİ
+-----------------------------------------
+Ev (Home) Dizini : /home/serok
+Mevcut Dizin     : /mnt/c/Users/erden/assignment/scripts
+
+[e] CPU BİLGİSİ
+-----------------------------------------
+CPU Modeli       : Intel(R) Core(TM) i5-14600KF
+Çekirdek Sayısı  : 10
+
+[f] BELLEK (MEMORY) KULLANIMI
+-----------------------------------------
+
+[g] DİSK KULLANIM ÖZETİ
+-----------------------------------------
+
+[h] ÇALIŞAN PROSES SAYISI
+-----------------------------------------
+Aktif Proses     : 44 adet
+
+[i] AĞ ARAYÜZLERİ VE IP ADRESLERİ
+-----------------------------------------
+
+=====================================================================
+Rapor başarıyla kaydedildi: system_report_2026-05-16_20-28-55.txt

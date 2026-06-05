@@ -1,0 +1,5 @@
+Ahmed Ali 85 90 78
+Sara Hassan 92 88 95
+Omar Yusuf 70 65 80
+Fatma Demir 95 97 93
+Mehmet Kaya 60 55 70

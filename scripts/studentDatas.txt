@@ -1,0 +1,5 @@
+kerem 10 20 30
+ali 20 30 40
+mehmet 30 40 50
+kemal 40 50 60
+ferit 50 60 70

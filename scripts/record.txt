@@ -1,0 +1,5 @@
+Pen20.00
+Pencil2.00
+Rubber3.50
+Notebook15.00
+Marker7.50

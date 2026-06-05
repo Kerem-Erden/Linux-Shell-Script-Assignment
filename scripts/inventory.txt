@@ -1,0 +1,5 @@
+1 Pen 5 20.00
+2 Pencil 10 2.00
+3 Rubber 3 3.50
+4 Notebook 8 15.00
+5 Marker 12 7.50

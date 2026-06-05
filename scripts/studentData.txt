@@ -1,0 +1,5 @@
+kerem 10 20 
+ali 20 30 
+kemal 30 40 
+ferit 40 50 
+batu 50 60 

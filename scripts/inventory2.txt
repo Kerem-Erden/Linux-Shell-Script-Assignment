@@ -1,0 +1,11 @@
+101 Kalem Kirtasiye 12 15
+102 Defter Kirtasiye 3 45
+103 Silgi Kirtasiye 25 10
+104 Kitap Kirtasiye 4 120
+201 Monitor Elektronik 8 4500
+202 Klavye Elektronik 2 750
+203 Mouse Elektronik 15 500
+204 Kulaklik Elektronik 1 1200
+301 Masa Mobilya 6 2500
+302 Sandalye Mobilya 18 800
+303 Dolap Mobilya 3 3500

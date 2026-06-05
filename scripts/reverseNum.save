@@ -1,0 +1,8 @@
+#!/bin/bash
+
+echo "Print a number: "
+read number
+reverse
+
+while [ $number -gt 0 ]
+
